@@ -1,0 +1,268 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #fff8ed;
+    color: #44251c;
+    line-height: 1.7;
+}
+
+header {
+    background: #681b2d;
+    color: #f5d78e;
+    text-align: center;
+    padding: 40px 15px;
+}
+
+header h1 {
+    font-size: 38px;
+    letter-spacing: 3px;
+}
+
+nav {
+    background: #3d101c;
+    text-align: center;
+    padding: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+section {
+    padding: 55px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #861f37;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+#home {
+    background: #f2dfc5;
+    padding: 100px 20px;
+}
+
+button {
+    background: #861f37;
+    color: white;
+    border: 2px solid #d5a64d;
+    padding: 13px 30px;
+    margin-top: 25px;
+    cursor: pointer;
+}
+
+#services {
+    background: white;
+}
+
+#services ul {
+    display: inline-block;
+    text-align: left;
+}
+
+#contact {
+    background: #f2dfc5;
+}
+
+footer {
+    background: #3d101c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+}
+
+/* Gallery Design */
+
+#gallery {
+    background: #fff8ed;
+}
+
+.gallery-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.gallery-card {
+    background: white;
+    width: 260px;
+    padding: 15px;
+    border: 1px solid #d5a64d;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px #00000015;
+}
+
+.design-box {
+    height: 190px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 7px;
+}
+
+.design-one {
+    background: linear-gradient(135deg, #681b2d, #b76e79);
+}
+
+.design-two {
+    background: linear-gradient(135deg, #4b1831, #c18b47);
+}
+
+.design-three {
+    background: linear-gradient(135deg, #54233f, #a66b72);
+}
+
+.gallery-card h3 {
+    color: #681b2d;
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+/* WhatsApp Contact Button */
+
+.whatsapp-btn {
+    display: inline-block;
+    background-color: #168b50;
+    color: white;
+    text-decoration: none;
+    padding: 14px 25px;
+    margin-top: 25px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.whatsapp-btn:hover {
+    background-color: #106c3d;
+}
+
+.gallery-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.gallery-card {
+    width: 280px;
+    background: white;
+    padding: 12px;
+    border: 1px solid #d5a64d;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px #00000015;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.gallery-card h3 {
+    color: #681b2d;
+    margin-top: 12px;
+}
+
+.gallery-card p {
+    font-size: 14px;
+    margin-top: 5px;
+}
+.embroidery-placeholder {
+    width: 100%;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 7px;
+    background: linear-gradient(135deg, #681b2d, #c18b47);
+}
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 30px 10px;
+    }
+
+    header h1 {
+        font-size: 25px;
+        letter-spacing: 1px;
+    }
+
+    nav {
+        padding: 12px 5px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+        font-size: 14px;
+    }
+
+    section {
+        padding: 40px 15px;
+    }
+
+    #home {
+        padding: 65px 15px;
+    }
+
+    section h2 {
+        font-size: 24px;
+    }
+
+    .gallery-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .gallery-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .gallery-card img {
+        height: 250px;
+    }
+
+    .whatsapp-btn {
+        display: inline-block;
+        max-width: 100%;
+    }
+}
